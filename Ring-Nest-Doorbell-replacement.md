@@ -1,11 +1,6 @@
 This particular flow creates a 30 second video clip when a motion detector detects motion, and uploads it to Google Photo's for viewing.  Mimicking the feature of the Ring Doorbell that scored very high on the WAF scale.
 
-
-
-
-
-
-
+![](https://user-images.githubusercontent.com/19808920/63650003-2fb1d380-c713-11e9-9f3c-d8e6b4f00707.png)
 
 For this flow, I'm basically calling ffmpeg to grab 30 seconds of video, then using [Upload-GPhotos](https://github.com/3846masa/upload-gphotos) to upload to Google Photos.  ( I had tried using the upload-gphotos node, but couldn't get the authentication to work in a headless/no desktop environment ).
 
