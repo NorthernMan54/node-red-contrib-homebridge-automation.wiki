@@ -1,4 +1,4 @@
-# Controlling lighting with homebridge and node-red.
+# Control lighting with homebridge and node-red.
 
 ## Background
 I am an absolute beginner and I find node-red + homebridge a steep learning curve.
