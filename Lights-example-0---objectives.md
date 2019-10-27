@@ -32,3 +32,6 @@ Additionally, a reaction is necessary if sunrise or sunset occur during appointm
 ## A note
 There will more ways to automate this situation with other Homebridge components or more clever use of node-red. However, the pages are not about finding the best way. They explain how I solved this in order to be of help to other people that want to start and use these fascinating components.
 
+Following pages:
+[example 1 : switch a light](https://github.com/NorthernMan54/node-red-contrib-homebridge-automation/wiki/Lights-example-1:--the--first-step---switch-a-light)
+
