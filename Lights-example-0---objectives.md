@@ -1,8 +1,8 @@
-# Controlling lighting during the day with homebridge and node-red.
+# Controlling lighting with homebridge and node-red.
 
 ## Background
 I am an absolute beginner and I find node-red + homebridge a steep learning curve.
-I will give some examples in this wiki pages as I go along and build my solution to help other newbies to make their first steps easier. These pages presume that you have a working installation of homebridge, node-red and the node-red-contrib-homebridge-automation component.
+I will give some examples in these wiki pages as I go along and build my solution to help other newbies to make their first steps easier. These pages presume that you have a working installation of homebridge, node-red and the node-red-contrib-homebridge-automation component. You should also know something about Javascript and JSON objects.
 
 So bear with me and let us have some fun with node-red.
 
@@ -33,5 +33,6 @@ Additionally, a reaction is necessary if sunrise or sunset occur during appointm
 There will more ways to automate this situation with other Homebridge components or more clever use of node-red. However, the pages are not about finding the best way. They explain how I solved this in order to be of help to other people that want to start and use these fascinating components.
 
 Following pages:
+
 [example 1 : switch a light](https://github.com/NorthernMan54/node-red-contrib-homebridge-automation/wiki/Lights-example-1:--the--first-step---switch-a-light)
 
