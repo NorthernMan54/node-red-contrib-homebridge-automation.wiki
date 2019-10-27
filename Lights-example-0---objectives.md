@@ -1,4 +1,6 @@
-# Background
+# Controlling lighting during the day with homebridge and node-red.
+
+## Background
 I am an absolute beginner and I find node-red + homebridge a steep learning curve.
 I will give some examples in this wiki pages as I go along and build my solution to help other newbies to make their first steps easier. These pages presume that you have a working installation of homebridge, node-red and the node-red-contrib-homebridge-automation component.
 
@@ -23,34 +25,10 @@ Appointments are held in a Apple iCloud Calendar.
 'homebridge-calendar' monitors this calendar and fakes a contact sensor that is open when there is an on-going event and closed when not.'homebridge-automation-calendar' fakes action sensor holding enumerated values about the sunrise position. One value is 'Timeoftheday'.
 'Timeoftheday' is on one of these values: 1 (Dawn), 2 (Sunrise), 3 (Daylight), 4 (Sunset), 5 (Dusk), 6 (Night).
 
-Do we have appointments. This is done with homebridge-calendar, building a ‘fake’ contact sensor, that is normally closed and ‘open’ when we have appointments.
-Do we have ‘before sunrise’, ‘during daylight’ or ‘after sunset’. This is done with homebridge-automation-calendar; this accessory produces a 2 for sunrise, a 3 for daylight and a 4 for sunset.
-Appointments (trigger) can start and end before, during or after daylight (condition).
-The sun’s position (trigger) can change during appointments (condition).
+Lighting needs to be set 30 minutes before the first appointment to welcome early arrivals and needs to switched off 30 minutes after the last appointment for the day. Currently an AppleScript scans the appointments calendar for the day and write one singel event in a special calendar, starting 30 minutes before the first appointment and ending 30 minutes after the last one; it is this calendar that is monitored by the 'homebridge-calendar' components. This logic may be brought into node-red later but such is the current situation.
 
-There are 3 scenes to set:
-= Morning: exterior lights on and normal white interior lights.
-= Day: exterior lights off and normal withe interior lights.
-= Night: exterior lights on and warm white interior lights.
+Additionally, a reaction is necessary if sunrise or sunset occur during appointments as the desired lighting scenes needs to be adapted.
 
-I build this in Homekit/Homebridge with 6 automations:
-1 = Start of agenda (trigger) before sunrise (condition): set scene ‘morning’
-2 = Start of agenda (trigger) during daylight (condition): set scene ‘day’
-3 = Start of agenda (trigger) after sunset (condition): set scene ‘night’
-4 = Sunrise to daylight (trigger) during agenda (condition): set scene ‘day’
-5 = Daylight to sunset (trigger) during agenda (condition): set scene ‘night’
-6 = End of agenda: all off
+## A note
+There will more ways to automate this situation with other Homebridge components or more clever use of node-red. However, the pages are not about finding the best way. They explain how I solved this in order to be of help to other people that want to start and use these fascinating components.
 
-However, using an iPad does not work well as automations do not fire reliably.
-
-I can now do the trigger bit in node-red but I always need a condition as well.
-My questions:
-1 = How do I use the hb-status node to retrieve status?
-2 = Does the hb-status node get updated so that the sun’s position and agenda ‘open’ or ‘close’ are correct over the course of the day?
-
-I hope I made the objective clear and all help is appreciated.
-Regards, ahartman, belgium
-
-# Prerequisites
-
-# Objective
