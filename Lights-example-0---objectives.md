@@ -28,6 +28,9 @@ Appointments are held in a Apple iCloud Calendar. Currently an AppleScript scans
 
 Lighting needs to be set 30 minutes before the first appointment to welcome early arrivals and needs to be switched off 30 minutes after the last appointment for the day. Additionally, a reaction is necessary if sunrise or sunset occur during appointments as the desired lighting scenes needs to be adapted.
 
+## The node-red-contrib-homebridge-automation component
+This component operates between Node-RED and Homebridge; it does not 'know' anything about accessories defined in Homekit itself.
+
 ## Notes
 1. Homebridge and Node-RED reside on a server that is always on. In this case - as in the majority of Homebridge/Node-RED instances - a Raspberry Pi SBC (single board computer) is used.
 2. There will more ways to automate this situation with other Homebridge components or more clever use of Node-RED. However, the pages are not about finding the best way. They explain how I solved this in order to be of help to other people that want to start and use these fascinating components.
