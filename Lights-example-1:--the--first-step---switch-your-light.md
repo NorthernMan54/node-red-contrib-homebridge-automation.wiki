@@ -10,7 +10,3 @@ In this example we will - not yet - monitor real-life events but we will create 
 We need only two components, it does not get any simpler that that.
 1. Component to create a test event: an 'inject' node.
 2. Component to control the light: a 'hb control' node representing a light accessory in your Homebridge setup.
-
-### The node-red-contrib-homebridge-automation component operates between Node-RED and Homebridge; it does not 'know' anything about accessories defined in Homekit itself.
-
-
