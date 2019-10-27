@@ -39,13 +39,12 @@ Lighting needs to be set 30 minutes before the first appointment to welcome earl
 ### The node-red-contrib-homebridge-automation component
 This component operates between Node-RED and Homebridge; it does not 'know' anything about accessories defined in Homekit itself. In a situation where an IKEA Gateway with lightbulb 1 is defined as an accessory in Homekit and another IKEA Gateway with lightbulb 2 is defined in Homebridge and exposed via Homebridge to Homekit, the user will not experience any difference between lightbulbs 1 and 2. However, only lightbulb 2 will be visible and controllable in Node-RED.
 
-![Homekit model](https://user-images.githubusercontent.com/688316/67634832-dc016900-f8c0-11e9-9141-2679be04b82e.png)
+![Homekit model](https://user-images.githubusercontent.com/688316/67634923-bcb70b80-f8c1-11e9-9356-235bc7675a5e.png)
 
 ## Notes
 1. Homebridge and Node-RED reside on a server that is always on. In this case - as in the majority of Homebridge/Node-RED instances - a Raspberry Pi SBC (single board computer) is used.
 2. There will more ways to automate this situation with other Homebridge components or more clever use of Node-RED. However, the pages are not about finding the best way. They explain how I solved this in order to be of help to other people that want to start and use these fascinating components.
 
 Following pages:
-
 [Example 1 : switch a light](https://github.com/NorthernMan54/node-red-contrib-homebridge-automation/wiki/Lights-example-1:--the--first-step---switch-a-light)
 
