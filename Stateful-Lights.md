@@ -1,6 +1,6 @@
 For me this is one of my highest WAF scoring home automation feature.  The ability to turn on and off a group of lights, and have the lights resume their previous state prior to being turned on a group.  I use this in a couple of different places in my house.  First I use it as part of my "When someone arrives home" automation.  So that when someone arrives home, various lights around the door and front hall turn on, then resume their previous state after about 15 minutes.  Secondly I have one of these setup for each of Alexa devices, to control all the devices in the room that the Alexa is installed in.  This allows you to call out to Alexa turn on all the lights, then have return to their previous state when you ask her to turn them off.
 
-![](https://user-images.githubusercontent.com/19808920/67819591-2f73e280-fa8c-11e9-97d0-38b96443b984.png)
+![](https://user-images.githubusercontent.com/19808920/67820449-a52d7d80-fa8f-11e9-9ea3-3b62f7dacded.png)
 
 For this flow, I also use 'HomeKit-bridged' to create the group turn on/off switch.
 
