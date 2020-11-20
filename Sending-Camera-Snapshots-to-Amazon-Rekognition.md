@@ -1,6 +1,6 @@
 This is a quick little flow I pulled together to PoC the usage of Amazon's Rekognition to detect content in my camera snapshots.  I have it setup to grab the snapshot when motion is detected, look for objects/labels in the picture, draw a box around them, and then upload the final image to google photos.
 
-![](https://user-images.githubusercontent.com/19808920/99148719-5bdaac80-2657-11eb-8165-ffd3b35f411d.png)
+![](https://user-images.githubusercontent.com/19808920/99751125-960cd980-2aaf-11eb-8845-aca502c2189c.png)
 
 For this I used a couple of different nodes and needed to create an account on Amazon AWS to obtain access to Rekognition, and create google photo's account to upload the image to.
 
