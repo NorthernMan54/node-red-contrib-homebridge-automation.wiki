@@ -8,6 +8,7 @@ For this I used a couple of different nodes and needed to create an account on A
 * npm i node-red-contrib-aws - This is the Amazon AWS SDK.
 * npm i node-red-contrib-post-object-detection - This includes the node 'bbox-image', which draws boxes on images.  A couple of notes with this package.  1 - It has a second node which is dependant on `Tensor Flow` and will raise an error during install.  It is not needed for my use case. 2 - I needed to install these packages to get `node canvas` to install `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`.
 * npm i NorthernMan54/node-red-contrib-easybotics-gphoto#patch-2 - This is a patched version of the gphoto-uploader that sends a message on upload.
+* npm i node-red-contrib-image-tools
 
 You will need to create an Amazon AWS Account to use Rekognition, details are [here.](https://docs.aws.amazon.com/rekognition/latest/dg/setting-up.html)
 
