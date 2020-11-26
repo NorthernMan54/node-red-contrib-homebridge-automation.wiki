@@ -2,6 +2,8 @@ I created this to have the lighting in my home office adjust automatically to th
 
 ![](https://user-images.githubusercontent.com/19808920/100387959-538b5580-2ff7-11eb-9255-37c7f5c1ee15.png)
 
+Based on the lights in my room and the outside lighting available, I have lights dim if the sensor detects over 37 lux, and brighten the lights if the sensor detects below 32 lux. ( This is in the Bright / Dim node ).  When the lights need to be adjusted, they are either brightened or dimmed by 5, and it moves the slider in steps of 1 every 1.5 seconds.  This way the changes are lighting level are mostly not noticed.
+
 Contributed Nodes Used
 
 * homebridge-automation
