@@ -5,7 +5,7 @@ This is a quick little flow I pulled together to PoC the usage of Amazon's Rekog
 For this I used a couple of different nodes and needed to create an account on Amazon AWS to obtain access to Rekognition, and create google photo's account to upload the image to.
 
 * npm i node-red-contrib-image-output - This takes an image passed as a payload and displays it in the workspace.
-* npm i node-red-contrib-aws - This is the Amazon AWS SDK.
+* npm i NorthernMan54/node-red-contrib-aws#patch-1 - This is a patched version of the Rekognition node that fixes a message concurrency issue that was outputting duplicate message objects.
 * npm i node-red-contrib-post-object-detection - This includes the node 'bbox-image', which draws boxes on images.  A couple of notes with this package.  1 - It has a second node which is dependant on `Tensor Flow` and will raise an error during install.  It is not needed for my use case. 2 - I needed to install these packages to get `node canvas` to install `sudo apt-get install build-essential libcairo2-dev libpango1.0-dev libjpeg-dev libgif-dev librsvg2-dev`.
 * npm i NorthernMan54/node-red-contrib-easybotics-gphoto#patch-2 - This is a patched version of the gphoto-uploader that sends a message on upload.
 * npm i node-red-contrib-image-tools
