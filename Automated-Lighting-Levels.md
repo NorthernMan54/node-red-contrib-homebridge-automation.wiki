@@ -1,4 +1,4 @@
-I created this to have the lighting in my home office adjust automatically to the outside lighting conditions that occur during the day so I don't end up sitting in the dark.  To provide the lighting levels to this flow I built a lux sensor using a BH1750 Illuminance sensor connected to a nodeMCU running Tasmota.  I sends level updates every few seconds to node-red.
+I created this to have the lighting in my home office adjust automatically to the outside lighting conditions that occur during the day so I don't end up sitting in the dark.  To provide the lighting levels to this flow I built a lux sensor using a BH1750 Illuminance sensor connected to a nodeMCU running Tasmota.  It sends level updates every few seconds to node-red.
 
 ![](https://user-images.githubusercontent.com/19808920/100387959-538b5580-2ff7-11eb-9255-37c7f5c1ee15.png)
 
